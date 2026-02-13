@@ -1,0 +1,10 @@
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\bin\Debug\prakt_11_3_kaigorodov.exe.config
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\bin\Debug\prakt_11_3_kaigorodov.exe
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\bin\Debug\prakt_11_3_kaigorodov.pdb
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.csproj.AssemblyReference.cache
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.Form1.resources
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.Properties.Resources.resources
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.csproj.GenerateResource.cache
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.csproj.CoreCompileInputs.cache
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.exe
+C:\Users\305-8\source\repos\prakt_11_3_kaigorodov\obj\Debug\prakt_11_3_kaigorodov.pdb
